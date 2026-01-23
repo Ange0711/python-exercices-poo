@@ -1,4 +1,3 @@
-#Entrainement 4
 from abc import ABC, abstractmethod
 
 class Client(ABC):
@@ -80,3 +79,4 @@ personnephysique1 = PersonnePhysique("rue Cricks 52 1060 Bruxelles","NDAM")
 
 personnemoral1.décrire()
 personnephysique1.décrire()
+
